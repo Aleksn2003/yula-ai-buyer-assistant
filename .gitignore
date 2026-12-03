@@ -1,0 +1,13 @@
+# Local secrets and settings
+.env
+*.env
+!.env.example
+
+# Runtime state and logs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+yula_ai_cache.json
+yula_search_state.json
+*.log

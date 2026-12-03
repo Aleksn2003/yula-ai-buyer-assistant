@@ -1,0 +1,7 @@
+pyTelegramBotAPI
+requests
+Pillow
+google-genai
+selenium
+webdriver-manager
+python-dotenv
